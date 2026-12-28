@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory &amp; Procurement Analytics System | Portfolio Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="assets/plotly.min.js"></script>
+  <script src="data.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">SUPPLY CHAIN BI</span>
+        <span class="brand-title">Inventory &amp; Procurement Analytics</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview">Overview</a>
+        <a href="#problem">Problem</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#datasets">Datasets</a>
+        <a href="#kpis">Key KPIs</a>
+        <a href="#dashboard">Dashboard Preview</a>
+        <a href="#findings">Findings</a>
+        <a href="#quality">Data Quality</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#repo">Repository</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Project Overview -->
+    <section id="overview" class="hero">
+      <div class="container">
+        <div class="sim-banner">
+          PORTFOLIO DEMONSTRATION &bull; SYNTHETIC / SIMULATED FY 2025 DATA (APEX INDUSTRIAL &amp; RETAIL SUPPLY CO.)
+        </div>
+        <h1>Enterprise Inventory &amp; Procurement Analytics System</h1>
+        <p class="hero-sub">
+          An end-to-end data engineering, SQL analytics, Advanced Excel MIS, Power BI Star Schema / DAX, and
+          automated replenishment showcase tracking <strong>500 SKUs</strong> across <strong>5 regional warehouses</strong>,
+          <strong>14 suppliers</strong>, <strong>3,563 Purchase Orders</strong>, and <strong>18,302 stock movements</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#dashboard" class="btn btn-primary">Explore Interactive Dashboard</a>
+          <a href="#quality" class="btn btn-secondary">Inspect Data Validation (29/29 Pass)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Business Problem -->
+    <section id="problem" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">01 / Business Context</span>
+          <h2>Business Problem Addressed</h2>
+          <p>Solving systemic visibility gaps across multi-warehouse inventory balances, vendor delivery compliance, and receiving dock reconciliation.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Stockouts &amp; Excess Lockup</h3>
+            <p>High-demand eastern depots run out of critical SKUs while stagnant hardware and hydraulic items sit untouched for 180+ days.</p>
+          </article>
+          <article class="card">
+            <h3>Delayed Supplier Deliveries</h3>
+            <p>Chronic late shipments and partial deliveries lacked standardized On-Time In-Full (OTIF) vendor accountability scoring.</p>
+          </article>
+          <article class="card">
+            <h3>PO vs. GRN Discrepancies</h3>
+            <p>Split multi-GRN receipts, over-deliveries, quality rejections, and overdue open commitments went unreconciled.</p>
+          </article>
+          <article class="card">
+            <h3>Slow-Moving &amp; Obsolete Stock</h3>
+            <p>No systematic ageing buckets existed to quantify working capital trapped beyond 90 and 180 days of inactivity.</p>
+          </article>
+          <article class="card">
+            <h3>Manual Monthly Spreadsheets</h3>
+            <p>Fragmented CSV copies caused formula drift, negative stock anomalies, duplicate transactions, and unvalidated balances.</p>
+          </article>
+          <article class="card">
+            <h3>Automated Replenishment</h3>
+            <p>Replaced static guesswork with statistical Reorder Points incorporating Lead-Time Demand and 95% service-level Safety Stock.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technology Stack -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">02 / Architecture &amp; Tooling</span>
+          <h2>Production Technology Stack</h2>
+        </div>
+        <div class="grid-5">
+          <div class="stack-card">
+            <div class="stack-tag">Data Engineering</div>
+            <h3>Python &amp; Pandas</h3>
+            <p>Synthetic simulation, raw anomaly detection, deterministic ETL cleaning, ledger reconciliation, and automated validation.</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-tag">Relational Store</div>
+            <h3>SQLite &amp; SQL</h3>
+            <p>Normalized FK schema, CTEs, multi-GRN pre-aggregation, RANK(), ROW_NUMBER(), LAG()/LEAD(), and rolling frames.</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-tag">Spreadsheet MIS</div>
+            <h3>Advanced Excel</h3>
+            <p>13-sheet workbook with 141,784 live formulas (_xlfn.XLOOKUP, SUMIFS, INDEX-MATCH, MAXIFS), Data Validation &amp; Power Query M guides.</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-tag">BI Semantic Layer</div>
+            <h3>Power BI &amp; DAX</h3>
+            <p>Conformed 4-Dim / 5-Fact Star Schema, 35+ DIVIDE()-safe measures, USERELATIONSHIP(), and 5-page enterprise PBIX guide.</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-tag">Interactive UI</div>
+            <h3>HTML / JS / Plotly</h3>
+            <p>Responsive web showcase rendering live figures directly from validated pipeline JSON outputs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Dataset Overview -->
+    <section id="datasets" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">03 / Simulated Data Warehouse</span>
+          <h2>Dataset Overview (12 Months: Jan–Dec 2025)</h2>
+          <p>Seven normalized relational tables spanning raw ingestion, automated cleaning, SQLite loading, and Power BI Star Schema exports.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Table / CSV</th>
+                <th>Role in Star Schema</th>
+                <th>Primary Key</th>
+                <th>Raw Rows</th>
+                <th>Clean Rows</th>
+                <th>Key Analytical Coverage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>Products.csv</code></td><td><code>Dim_Product</code></td><td><code>Product_ID</code></td><td>500</td><td>500</td><td>6 categories, 18 sub-categories, costs, margins, lead times</td></tr>
+              <tr><td><code>Suppliers.csv</code></td><td><code>Dim_Supplier</code></td><td><code>Supplier_ID</code></td><td>14</td><td>14</td><td>3 performance tiers, contract status (Active, Under Review, Probation)</td></tr>
+              <tr><td><code>Warehouses.csv</code></td><td><code>Dim_Warehouse</code></td><td><code>Warehouse_ID</code></td><td>5</td><td>5</td><td>5 regional hubs (Chicago, Dallas, Atlanta, Newark, Los Angeles)</td></tr>
+              <tr><td><code>Inventory.csv</code></td><td><code>Fact_Inventory</code></td><td><code>Inventory_ID</code></td><td>1,964</td><td>1,964</td><td>Opening + Received - Issued = Available Stock reconciled as of 2025-12-31</td></tr>
+              <tr><td><code>Purchase_Orders.csv</code></td><td><code>Fact_PurchaseOrders</code></td><td><code>PO_ID</code></td><td>3,565</td><td>3,563</td><td>Completed, Partially Received, Pending, and Cancelled POs</td></tr>
+              <tr><td><code>Goods_Receipts.csv</code></td><td><code>Fact_GoodsReceipts</code></td><td><code>GRN_ID</code></td><td>4,200</td><td>4,197</td><td>Supports 0–3 split GRNs per PO; accepted/rejected dock inspection</td></tr>
+              <tr><td><code>Stock_Movements.csv</code></td><td><code>Fact_StockMovements</code></td><td><code>Movement_ID</code></td><td>18,309</td><td>18,302</td><td>Purchase Receipts, Sales Issues, Returns, and Cycle Adjustments</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Key KPIs -->
+    <section id="kpis" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">04 / Verified Executive Metrics</span>
+          <h2>Key Performance Indicators (FY 2025)</h2>
+          <p>All KPIs below reconcile identically across Python, SQLite, Excel MIS, and DAX definitions.</p>
+        </div>
+        <div class="kpi-grid" id="global-kpi-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Dashboard Preview -->
+    <section id="dashboard" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">05 / Interactive Web Simulation</span>
+          <h2>Enterprise Dashboard Preview</h2>
+          <p class="disclaimer-inline">
+            <strong>Transparency Note:</strong> These interactive Plotly visuals simulate the 5-page Power BI layout defined in <code>powerbi/PowerBI_Build_Guide.md</code> using actual pipeline outputs—they are web visualizations, not embedded Power BI Desktop screenshots.
+          </p>
+        </div>
+
+        <div class="dashboard-shell">
+          <div class="dash-toolbar">
+            <div class="dash-tabs" role="tablist" aria-label="Dashboard Pages">
+              <button class="tab-btn active" data-tab="exec">1. Executive Overview</button>
+              <button class="tab-btn" data-tab="inv">2. Inventory &amp; Ageing</button>
+              <button class="tab-btn" data-tab="proc">3. Procurement Trends</button>
+              <button class="tab-btn" data-tab="recon">4. PO–GRN Reconciliation</button>
+              <button class="tab-btn" data-tab="sup">5. Supplier Performance</button>
+            </div>
+            <div class="dash-filters">
+              <label>
+                Warehouse
+                <select id="filter-warehouse">
+                  <option value="ALL">All Warehouses (5)</option>
+                </select>
+              </label>
+              <label>
+                Category
+                <select id="filter-category">
+                  <option value="ALL">All Categories (6)</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="filtered-kpi-bar" id="filtered-kpi-bar"></div>
+
+          <div class="tab-panel active" id="tab-exec">
+            <div class="chart-grid-2">
+              <div class="chart-card"><div id="chart-exec-monthly" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-exec-category" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-exec-warehouse" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-exec-supplier" class="plot-box"></div></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-inv">
+            <div class="chart-grid-2">
+              <div class="chart-card"><div id="chart-inv-ageing" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-inv-turnover" class="plot-box"></div></div>
+            </div>
+            <div class="table-card">
+              <h3>Top Prioritized Reorder Alerts (Automated ROP Engine)</h3>
+              <div class="table-wrap" id="table-reorder-alerts"></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-proc">
+            <div class="chart-grid-2">
+              <div class="chart-card"><div id="chart-proc-trend" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-proc-catspend" class="plot-box"></div></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-recon">
+            <div class="chart-grid-2">
+              <div class="chart-card"><div id="chart-recon-status" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-recon-delays" class="plot-box"></div></div>
+            </div>
+            <div class="table-card">
+              <h3>Top PO–GRN Variance &amp; Quality Exception Log</h3>
+              <div class="table-wrap" id="table-recon-exceptions"></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-sup">
+            <div class="chart-grid-2">
+              <div class="chart-card"><div id="chart-sup-matrix" class="plot-box"></div></div>
+              <div class="chart-card"><div id="chart-sup-rej" class="plot-box"></div></div>
+            </div>
+            <div class="table-card">
+              <h3>Complete 14-Supplier OTIF &amp; Quality Scorecard</h3>
+              <div class="table-wrap" id="table-supplier-scorecard"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Analytical Findings -->
+    <section id="findings" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">06 / Management Insights</span>
+          <h2>Key Analytical Findings &amp; Action Plan</h2>
+        </div>
+        <div class="grid-2" id="findings-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. Data Quality & Reconciliation -->
+    <section id="quality" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">07 / Data Governance &amp; Auditing</span>
+          <h2>Data Quality &amp; Reconciliation Audit (50/50 Defects Remediated)</h2>
+          <p>Controlled anomalies injected into <code>data/raw/</code> were detected, quarantined or repaired deterministically, and verified across 29 automated checks.</p>
+        </div>
+        <div class="table-wrap" id="table-dq-log"></div>
+      </div>
+    </section>
+
+    <!-- 9. Project Workflow -->
+    <section id="workflow" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">08 / End-to-End Architecture</span>
+          <h2>Automated Execution Workflow</h2>
+        </div>
+        <div class="workflow-steps">
+          <div class="wf-step"><span>1</span><strong>Generate Raw CSVs</strong><small>python/generate_data.py</small></div>
+          <div class="wf-arrow">&rarr;</div>
+          <div class="wf-step"><span>2</span><strong>Clean &amp; Reconcile</strong><small>python/data_cleaning.py</small></div>
+          <div class="wf-arrow">&rarr;</div>
+          <div class="wf-step"><span>3</span><strong>Load SQLite &amp; SQL</strong><small>load_database.py + sql/*.sql</small></div>
+          <div class="wf-arrow">&rarr;</div>
+          <div class="wf-step"><span>4</span><strong>Validate (29/29)</strong><small>python/data_validation.py</small></div>
+          <div class="wf-arrow">&rarr;</div>
+          <div class="wf-step"><span>5</span><strong>Excel MIS &amp; Power BI</strong><small>build_excel_mis.py + DAX</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. GitHub Repository & Quickstart -->
+    <section id="repo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">09 / Repository &amp; Reproducibility</span>
+          <h2>Project Structure &amp; Execution</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Directory Structure</h3>
+            <pre class="code-block">Inventory-Procurement-Analytics/
+├── data/ (raw/, clean/, processed/powerbi/)
+├── database/inventory_procurement.db
+├── python/ (generate_data, data_cleaning, load_database, data_validation, main, build_excel_mis)
+├── sql/ (inventory, procurement, po_grn_reconciliation, supplier_performance)
+├── excel/Inventory_Procurement_MIS.xlsx
+├── powerbi/ (dax_measures.dax, data_model.md, PowerBI_Build_Guide.md)
+├── dashboard/portfolio_web_app/
+├── reports/ (data_quality_report.csv, business_insights.md)
+├── docs/ (BRD, Data Dictionary, KPIs, Validation, Guides)
+└── screenshots/</pre>
+          </div>
+          <div class="card">
+            <h3>Run Locally in 3 Commands</h3>
+            <pre class="code-block"># 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Execute full ETL, SQLite load, validation &amp; SQL checks
+python python/main.py
+
+# 3. Rebuild Excel MIS &amp; refresh Web Dashboard assets
+python python/build_excel_mis.py
+python python/generate_web_and_charts.py</pre>
+            <p class="repo-note">
+              All SQL scripts, Excel MIS workbooks, Power BI Star Schema CSVs, and this interactive portfolio site stay 100% synchronized from one single source of truth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Inventory &amp; Procurement Analytics System &bull; Simulated FY 2025 Portfolio Project</span>
+      <span>Built with Python, SQLite, Advanced Excel, Power BI DAX &amp; Plotly</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
